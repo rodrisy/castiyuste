@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex">
+  <title>Página no encontrada | Casti Yuste Coach</title>
+  <style>
+    body { margin:0; min-height:100vh; display:grid; place-items:center; background:#fdf6f2; color:#3d3530; font-family:Lato,Helvetica,Arial,sans-serif; text-align:center; }
+    main { padding:24px; } h1 { font-family:Georgia,serif; color:#6b8d58; }
+    a { color:#b8614e; font-weight:700; }
+  </style>
+</head>
+<body>
+<main id="msg" hidden>
+  <h1>Esta página no existe</h1>
+  <p>Puede que el enlace sea antiguo.</p>
+  <p><a id="go-blog" href="/blog.html">Ver el blog</a> · <a id="go-home" href="/">Ir al inicio</a></p>
+</main>
+<noscript><p><a href="/">Ir al inicio</a></p></noscript>
+<script>
+  // Lleva los enlaces del antiguo WordPress a su página nueva.
+  (function () {
+    var PAGES = {
+          "home/programa": "programa.html",
+          "coachinggrupal": "coaching-grupal.html",
+          "coachingpersonal": "coaching-personal.html",
+          "mimetodo": "mi-metodo.html",
+          "politicaprivacidad": "politica-privacidad.html",
+          "sobremi": "sobre-mi.html",
+          "cart": "libros.html",
+          "home": "index.html",
+          "blog": "blog.html",
+          "contacto": "contacto.html",
+          "libros": "libros.html",
+          "talleres": "talleres.html",
+          "feed": "blog.html",
+          "category/sin-categoria": "blog.html",
+          "category/conferencias": "blog.html?cat=Conferencias",
+          "category/emociones": "blog.html?cat=Emociones",
+          "category/family": "blog.html?cat=Family",
+          "category/herramientas": "blog.html?cat=Herramientas",
+          "category/personal": "blog.html?cat=Personal",
+          "category/publicaciones": "blog.html?cat=Publicaciones",
+          "category/talleres": "blog.html?cat=Talleres",
+          "category/valores": "blog.html?cat=Valores"
+    };
+    // En usuario.github.io/castiyuste/ el sitio no está en la raíz del dominio.
+    var base = /\.github\.io$/.test(location.hostname) ? '/' + location.pathname.split('/')[1] + '/' : '/';
+    var path = location.pathname.slice(base.length).replace(/^\/+|\/+$/g, '');
+    function show() {
+      document.getElementById('go-blog').href = base + 'blog.html';
+      document.getElementById('go-home').href = base;
+      document.getElementById('msg').hidden = false;
+    }
+    if (Object.prototype.hasOwnProperty.call(PAGES, path)) return location.replace(base + PAGES[path]);
+    if (path.indexOf('wp-content/uploads/') === 0) return location.replace(base + 'img/' + path.slice(19));
+    if (!path || /[\/.]/.test(path)) return show();
+    fetch(base + 'data/posts.json').then(function (r) { return r.json(); }).then(function (posts) {
+      var hit = posts.some(function (p) { return p.slug === path; });
+      if (hit) location.replace(base + 'posts/' + path + '.html'); else show();
+    }).catch(show);
+  })();
+</script>
+</body>
+</html>

@@ -15,26 +15,34 @@ castiyuste/
 ├── libros.html             → Libros
 ├── blog.html               → Blog (lista de artículos)
 ├── contacto.html           → Contacto
-├── admin.html              → ✍️ PANEL PARA ESCRIBIR NUEVOS POSTS
+├── admin.html              → ✍️ EDITOR DEL BLOG
 ├── politica-privacidad.html
 ├── css/styles.css          → Todos los estilos
 ├── js/main.js              → Funcionalidad general
 ├── js/blog.js              → Carga y muestra los posts del blog
 ├── data/posts.json         → Índice de todos los artículos del blog
-└── posts/                  → Los 43 artículos del blog (archivos HTML)
+└── posts/                  → Los artículos del blog (archivos HTML)
 
 CÓMO ESCRIBIR UN NUEVO ARTÍCULO
 ---------------------------------
-1. Abre el Terminal (Mac: Cmd+Espacio → "Terminal")
-2. Navega a la carpeta del sitio:
-   cd ruta/a/tu/carpeta/castiyuste
-3. Inicia un servidor local:
-   python3 -m http.server 8000
-4. Abre Chrome y ve a: http://localhost:8000/admin.html
-5. Escribe tu artículo, rellena los datos y pulsa "Generar"
-6. Se descargará un archivo HTML — muévelo a la carpeta posts/
-7. Copia la línea JSON al principio de data/posts.json
-8. ¡Listo! El artículo aparecerá en el blog automáticamente.
+1. Abre la página /admin.html de la web (guárdala en favoritos).
+2. Pulsa «Escribir un artículo nuevo», escribe y añade fotos.
+3. Pulsa «Publicar». La web se actualiza sola en uno o dos minutos.
+También puedes editar o borrar los artículos ya publicados.
+
+La primera vez en cada ordenador hay que pegar una «llave» (token de
+GitHub). Las instrucciones para crearla están en la propia página.
+
+FORMULARIOS (CONTACTO Y NEWSLETTER)
+------------------------------------
+Usan https://web3forms.com. La clave se pone en js/main.js, en
+WEB3FORMS_KEY. Mientras esté vacía, los formularios abren el programa
+de correo del visitante con el mensaje ya escrito.
+
+ENLACES DEL ANTIGUO WORDPRESS
+------------------------------
+_redirects (Cloudflare Pages) y 404.html (GitHub Pages) llevan las
+direcciones antiguas a las nuevas.
 
 CÓMO VER EL SITIO EN LOCAL
 ----------------------------
