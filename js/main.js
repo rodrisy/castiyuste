@@ -4,7 +4,7 @@
 
 // Clave de https://web3forms.com (gratis, sin contraseña). No es secreta: está
 // pensada para ir en la web y sólo permite enviar mensajes al correo de Casti.
-const WEB3FORMS_KEY = '';
+const WEB3FORMS_KEY = 'f641f20d-205b-48c8-a1bb-da290b35d29f';
 const CONTACT_EMAIL = 'info@castiyuste.com';
 
 document.addEventListener('DOMContentLoaded', function () {
