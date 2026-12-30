@@ -1,8 +1,12 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="UTF-8"/><title>Política de Privacidad | Casti Yuste</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link rel="stylesheet" href="css/styles.css"></head>
+<html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><title>Política de Privacidad | Casti Yuste</title>
+<link rel="icon" type="image/png" href="img/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
 <body>
 <!-- ANNOUNCEMENT BAR -->
 <div class="announce">
@@ -11,8 +15,8 @@
 
 <!-- HEADER -->
 <header class="site-header">
-  <a href="index.html" class="brand"><img src="img/logos/casti-yuste-text-white.png" alt="Casti Yuste Coach" class="brand-word"><img src="img/logos/globe-hearts-white.png" alt="" class="brand-icon"></a>
-  <ul class="nav-links">
+  <a href="index.html" class="brand"><img src="img/brand/wordmark.png" alt="Casti Yuste Coach" class="brand-word" width="520" height="189"><img src="img/brand/globe-color.png" alt="" class="brand-icon" width="193" height="240"></a>
+  <ul class="nav-links" id="menu">
     <li><a href="index.html">Home</a></li>
     <li><a href="sobre-mi.html">Sobre mí</a></li>
     <li><a href="coaching.html">Coaching</a></li>
@@ -20,25 +24,49 @@
     <li><a href="libros.html">Libros</a></li>
     <li><a href="blog.html">Blog</a></li>
     <li><a href="contacto.html">Contacto</a></li>
+    <li class="nav-cta"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reservar sesión</a></li>
   </ul>
-  <div class="header-social">
-    <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-    <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-    <a href="https://www.facebook.com/casti.yuste/" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
-    <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
-    <a href="mailto:castiyustecoach@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  </div>
-  <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary header-cta">Reservar sesión</a>
+  <button class="nav-hamburger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
-<section class="page-hero"><div class="page-hero-content"><p class="page-hero-label">Legal</p><h1 class="page-hero-title">Política de Privacidad</h1></div></section>
-<section class="section section-cream"><div class="container-narrow">
-<p style="color:var(--text-mid);margin-bottom:1rem;">En cumplimiento de la normativa de protección de datos personales, se informa al usuario de que los datos personales recabados a través de este sitio web serán tratados por Casti Yuste como responsable del tratamiento.</p>
-<h2 style="font-family:var(--font-heading);color:var(--green-dark);margin:1.5rem 0 0.75rem;">Finalidad del tratamiento</h2>
-<p style="color:var(--text-mid);margin-bottom:1rem;">Los datos se tratan para gestionar las consultas recibidas a través del formulario de contacto y para el envío de comunicaciones relacionadas con los servicios de coaching y newsletter, previa suscripción voluntaria del usuario.</p>
-<h2 style="font-family:var(--font-heading);color:var(--green-dark);margin:1.5rem 0 0.75rem;">Derechos</h2>
-<p style="color:var(--text-mid);margin-bottom:1rem;">El usuario puede ejercer sus derechos de acceso, rectificación, supresión, limitación, portabilidad u oposición dirigiéndose a info@castiyuste.com.</p>
-<p style="color:var(--text-light);font-size:0.85rem;margin-top:2rem;">Última actualización: Enero 2026</p>
-</div></section>
-<footer><div class="footer-bottom" style="max-width:1100px;margin:0 auto;padding:20px;"><p>© 2026 Casti Yuste Coach.</p></div></footer>
-<script src="js/main.js"></script><a href="coaching.html" class="badge-fab">¿Nueva<br>por aquí?</a>
+
+<section class="page-hero"><div class="shell"><h1>Política de Privacidad</h1></div></section>
+
+<section class="section">
+  <div class="shell">
+    <div class="prose legal">
+      <p>En cumplimiento de la normativa de protección de datos personales, se informa al usuario de que los datos personales recabados a través de este sitio web serán tratados por Casti Yuste como responsable del tratamiento.</p>
+      <h2>Finalidad del tratamiento</h2>
+      <p>Los datos se tratan para gestionar las consultas recibidas a través del formulario de contacto y para el envío de comunicaciones relacionadas con los servicios de coaching y newsletter, previa suscripción voluntaria del usuario.</p>
+      <h2>Derechos</h2>
+      <p>El usuario puede ejercer sus derechos de acceso, rectificación, supresión, limitación, portabilidad u oposición dirigiéndose a info@castiyuste.com.</p>
+      <p>Última actualización: Enero 2026</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Casti Yuste</div>
+      <p>Coach Experta Internacional en Valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas con mi método «Despegar Consciente».</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Páginas</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="libros.html">Libros</a></li><li><a href="blog.html">Blog</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contacto</h4>
+      <a href="mailto:info@castiyuste.com">info@castiyuste.com</a>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/casti.yuste/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Casti Yuste Coach.</p><a href="politica-privacidad.html">Política de privacidad</a></div>
+</footer>
+<script src="js/main.js"></script><a href="coaching.html" class="badge-fab">¿Nueva por aquí?</a>
 </body></html>

@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coaching Personal | Casti Yuste Coach</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -15,8 +18,8 @@
 
 <!-- HEADER -->
 <header class="site-header">
-  <a href="index.html" class="brand"><img src="img/logos/casti-yuste-text-white.png" alt="Casti Yuste Coach" class="brand-word"><img src="img/logos/globe-hearts-white.png" alt="" class="brand-icon"></a>
-  <ul class="nav-links">
+  <a href="index.html" class="brand"><img src="img/brand/wordmark.png" alt="Casti Yuste Coach" class="brand-word" width="520" height="189"><img src="img/brand/globe-color.png" alt="" class="brand-icon" width="193" height="240"></a>
+  <ul class="nav-links" id="menu">
     <li><a href="index.html">Home</a></li>
     <li><a href="sobre-mi.html">Sobre mí</a></li>
     <li><a href="coaching.html">Coaching</a></li>
@@ -24,43 +27,43 @@
     <li><a href="libros.html">Libros</a></li>
     <li><a href="blog.html">Blog</a></li>
     <li><a href="contacto.html">Contacto</a></li>
+    <li class="nav-cta"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reservar sesión</a></li>
   </ul>
-  <div class="header-social">
-    <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-    <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-    <a href="https://www.facebook.com" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
-    <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
-    <a href="mailto:castiyustecoach@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  </div>
-  <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary header-cta">Reservar sesión</a>
+  <button class="nav-hamburger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
 
-<!-- HERO — oscuro, con foto -->
-<section class="about-hero">
-  <div class="shell">
-    <div class="about-hero-split">
-      <div>
-        <span class="eyebrow on-dark">Sesiones 1:1</span>
-        <h1 class="display">Coaching Personal</h1>
-        <p class="about-hero-lede">El proceso de <strong>coaching personal es de acompañamiento,</strong> que comienza analizando tu presente y determinando cuál es tu punto de partida y tus circunstancias.</p>
-        <p class="about-hero-lede">Cada una tiene una duración de 60 – 90 minutos aprox. en la cual una vez identificado el punto de partida, analizaremos las limitaciones y áreas a mejorar, <strong>potenciando tus fortalezas y alineando tus valores, reconociendo tu posición en el sistema</strong>.</p>
-        <p class="about-hero-lede"><strong>La química entre el coach y coachee</strong> (la persona que realiza el cambio) en los procesos es esencial, basada en la <strong>confianza, respeto y confidencialidad,</strong> por eso la <strong>primera sesión GRATUITA.</strong></p>
-      </div>
-      <div class="about-hero-figure wide">
-        <img src="img/2023/05/maxime-horlaville-CSWllKT9wPw-unsplash-scaled.jpg"
-             alt="Rótulo de neón que dice «The journey is on»">
-      </div>
+<!-- PORTADA -->
+<section class="split-hero">
+  <div class="split-hero-text">
+    <span class="eyebrow">Sesiones 1:1</span>
+    <h1 class="display">Coaching Personal</h1>
+    <p class="lede">El proceso de coaching personal es de acompañamiento, que comienza analizando tu presente y determinando cuál es tu punto de partida y tus circunstancias.</p>
+    <div class="btn-row"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reserva tu primera sesión gratis</a></div>
+  </div>
+  <div class="split-hero-photo">
+    <img src="img/2023/05/maxime-horlaville-CSWllKT9wPw-unsplash-scaled.jpg" alt="Rótulo de neón que dice «The journey is on»" fetchpriority="high">
+  </div>
+</section>
+
+<!-- CÓMO SON LAS SESIONES -->
+<section class="section" style="padding-bottom:0;">
+  <div class="shell beneficios">
+    <h2 class="section-title">Así son las sesiones</h2>
+    <div class="prose">
+      <p>Cada una tiene una duración de 60 – 90 minutos aprox. en la cual una vez identificado el punto de partida, analizaremos las limitaciones y áreas a mejorar, <strong>potenciando tus fortalezas y alineando tus valores, reconociendo tu posición en el sistema</strong>.</p>
+      <p><strong>La química entre el coach y coachee</strong> (la persona que realiza el cambio) en los procesos es esencial, basada en la <strong>confianza, respeto y confidencialidad</strong>, por eso la <strong>primera sesión GRATUITA.</strong></p>
     </div>
   </div>
 </section>
 
 <!-- BENEFICIOS -->
-<section class="section section-cream">
+<section class="section">
   <div class="shell">
     <div class="story-split">
       <div class="story-media">
         <img src="img/2026/01/kyle-glenn-IFLgWYlT2fI-unsplash-1024x683.jpg"
-             alt="Señal de cruce de caminos en una carretera">
+             alt="Señal de cruce de caminos en una carretera" loading="lazy">
       </div>
       <div class="story-body">
         <h2 class="section-title">¿Sabes los beneficios que tiene el Coaching en tu desarrollo personal?</h2>
@@ -75,9 +78,9 @@
 <!-- SERVICIOS -->
 <section class="section section-peach">
   <div class="shell">
-    <div class="text-center" style="max-width:60ch;margin:0 auto 2.6rem;">
-      <h2 class="section-title" style="margin-bottom:0.5rem;">Cuenta contigo, cuenta conmigo.</h2>
-      <p style="color:var(--text-mid);font-size:1.1rem;">Reserva tu primera sesión GRATIS.</p>
+    <div class="section-head">
+      <h2 class="section-title">Cuenta contigo, cuenta conmigo.</h2>
+      <p>Reserva tu primera sesión GRATIS.</p>
     </div>
     <div class="offer-grid">
       <div class="offer-card">
@@ -85,35 +88,28 @@
         <p>Un espacio de confianza y seguridad, donde se establece un diálogo abierto de apoyo, diseñado para que descubras tus capacidades y disfrutes de una vida plena allá donde te encuentres. Enfocado en acompañarte mediante 6 sesiones en las que identificarás tus valores, fortalezas y debilidades para gestionarlas y elaborar un plan de acción saludable para alcanzar tus metas.</p>
         <div class="offer-foot">
           <span class="offer-kicker">¿Decidid@ a iniciar tu cambio?</span>
-          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-salmon">¡RESERVAR!</a>
+          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">¡Reservar!</a>
         </div>
       </div>
       <div class="offer-card">
         <h3>Sesión de Valores</h3>
         <p>Sesión personal y única enfocada en que identifiques tus 5 valores fundamentales, descubras cuál es tu Modelo Triaxial y mediante un plan de acción personal, consigas alinearlos para vivir en coherencia con ellos saludablemente. Para ello, utilizaré la herramienta El Valor de los Valores de Zinquo.</p>
-        <div class="offer-foot">
-          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-salmon">¡RESERVAR!</a>
-        </div>
+        <div class="offer-foot"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">¡Reservar!</a></div>
       </div>
       <div class="offer-card">
         <h3>Sesión Gestión del Estrés</h3>
         <p>Mediante la herramienta «El Mapa del Stress» de Zinquo, esta sesión personal se enfoca en que reconozcas cuáles son los signos y síntomas que te provoca el estrés, identifiques las fuentes que te generan estrés y cuáles son tus moduladores. Todo ello te llevará a descubrir la manera saludable de gestionar tus estresores, para minimizarlo e incluso eliminarlo.</p>
-        <div class="offer-foot">
-          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-salmon">¡RESERVAR!</a>
-        </div>
+        <div class="offer-foot"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">¡Reservar!</a></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- QUÉ VAS A CONSEGUIR -->
-<section class="section section-cream">
-  <div class="shell">
-    <div class="text-center" style="max-width:52ch;margin:0 auto 2.4rem;">
-      <h2 class="section-title">¿Qué vas a conseguir con coaching personal?</h2>
-    </div>
-    <div style="max-width:860px;margin:0 auto;">
-      <ul class="benefits-list">
+<section class="section">
+  <div class="shell beneficios">
+    <h2 class="section-title">¿Qué vas a conseguir con coaching personal?</h2>
+    <ul class="benefits-list">
         <li>Autoconocimiento.</li>
         <li>Identificar tus fortalezas.</li>
         <li>Identificar y alinear tus valores.</li>
@@ -124,8 +120,7 @@
         <li>Mejorar las relaciones interpersonales.</li>
         <li>Aprender a tomar decisiones de una manera saludable.</li>
         <li>Gestionar emociones.</li>
-      </ul>
-    </div>
+    </ul>
   </div>
 </section>
 
@@ -133,54 +128,64 @@
 <section class="feature-dark">
   <div class="shell">
     <div class="quote-block">
-      <blockquote>&laquo; Sólo Tú puedes cambiar tu vida. Nadie puede hacerlo por Tí &raquo;</blockquote>
+      <blockquote>«Sólo Tú puedes cambiar tu vida. Nadie puede hacerlo por Tí»</blockquote>
       <cite>Carol Burnett</cite>
     </div>
   </div>
 </section>
 
 <!-- TESTIMONIOS -->
-<section class="section section-peach">
+<section class="section">
   <div class="shell">
-    <div class="text-center" style="margin:0 auto 2.4rem;">
-      <h2 class="section-title">~ Testimonios y opiniones ~</h2>
-    </div>
-    <div class="testimonials-2">
-      <div class="testimonial-card">
-        <p>«La mayor ventaja que el coaching me ha aportado ha sido darme pautas a la hora de enfocar de manera correcta mi objetivo profesional. He conseguido optimizar mi objetivo y canalizar el aspecto afectivo que impedía avanzar en mi propósito. Ahora me siento mucho mejor y con ganas de conseguir mi objetivo profesional.»</p>
-        <div class="who">Ana Isabel Rodríguez ~</div>
-      </div>
-      <div class="testimonial-card">
-        <p>«La mayor ventaja que me ha aportado el proceso de coaching ha sido la habilidad de organización de mi tiempo, pudiendo dedicar tiempo a mis actividades personales y gustos.»</p>
-        <div class="who">Mariela Flores ~</div>
-      </div>
+    <h2 class="section-title">Testimonios y opiniones</h2>
+    <div class="reviews">
+      <article class="review-card">
+        <p class="review-text">«La mayor ventaja que el coaching me ha aportado ha sido darme pautas a la hora de enfocar de manera correcta mi objetivo profesional. He conseguido optimizar mi objetivo y canalizar el aspecto afectivo que impedía avanzar en mi propósito. Ahora me siento mucho mejor y con ganas de conseguir mi objetivo profesional.»</p>
+        <div class="review-who"><span class="review-name">Ana Isabel Rodríguez</span></div>
+      </article>
+      <article class="review-card">
+        <p class="review-text">«La mayor ventaja que me ha aportado el proceso de coaching ha sido la habilidad de organización de mi tiempo, pudiendo dedicar tiempo a mis actividades personales y gustos.»</p>
+        <div class="review-who"><span class="review-name">Mariela Flores</span></div>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- NEWSLETTER -->
-<section class="section section-cream newsletter-section" style="position:relative;">
-  <div class="dot-pattern" style="top:20px;right:40px;"></div>
-  <div class="shell">
-    <div class="newsletter-inner">
-      <h2>No te pierdas mis próximos talleres y novedades.</h2>
-      <p>Suscríbete a mi newsletter para estar unidos en el viaje.</p>
-      <form class="newsletter-form">
-        <input type="email" placeholder="Tu correo electrónico" required>
-        <button type="submit" class="btn btn-green">Suscribirme</button>
-      </form>
-    </div>
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <h2>No te pierdas mis próximos talleres y novedades.</h2>
+    <p>Suscríbete a mi newsletter para estar unidos en el viaje.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" autocomplete="email" required>
+      <button type="submit" class="btn btn-dark">Suscribirme</button>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="footer-inner">
-    <div class="footer-brand"><div class="footer-logo">Casti Yuste</div><p>Coach Experta Internacional en Valores y expatriaciones.</p><div class="footer-social"><a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a><a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a><a href="mailto:castiyustecoach@gmail.com"><i class="fas fa-envelope"></i></a></div></div>
-    <div class="footer-nav"><h4>Páginas</h4><ul><li><a href="index.html">Home</a></li><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="libros.html">Libros</a></li><li><a href="blog.html">Blog</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
-    <div class="footer-contact"><h4>Contacto</h4><p><i class="fas fa-envelope" style="margin-right:6px;"></i> info@castiyuste.com</p></div>
+    <div class="footer-brand">
+      <div class="footer-logo">Casti Yuste</div>
+      <p>Coach Experta Internacional en Valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas con mi método «Despegar Consciente».</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Páginas</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="libros.html">Libros</a></li><li><a href="blog.html">Blog</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contacto</h4>
+      <a href="mailto:info@castiyuste.com">info@castiyuste.com</a>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/casti.yuste/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
   </div>
   <div class="footer-bottom"><p>© 2026 Casti Yuste Coach.</p><a href="politica-privacidad.html">Política de privacidad</a></div>
 </footer>
 <script src="js/main.js"></script>
-<a href="coaching.html" class="badge-fab">¿Nueva<br>por aquí?</a>
+<a href="coaching.html" class="badge-fab">¿Nueva por aquí?</a>
 </body></html>

@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Casti Yuste Coach | Experta Internacional en Valores y Expatriaciones</title>
   <meta name="description" content="Soy Casti Yuste, coach experta internacional en valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas.">
+  <link rel="icon" type="image/png" href="img/brand/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -19,8 +21,8 @@
 
 <!-- HEADER -->
 <header class="site-header">
-  <a href="index.html" class="brand"><img src="img/logos/casti-yuste-text-white.png" alt="Casti Yuste Coach" class="brand-word"><img src="img/logos/globe-hearts-white.png" alt="" class="brand-icon"></a>
-  <ul class="nav-links">
+  <a href="index.html" class="brand"><img src="img/brand/wordmark.png" alt="Casti Yuste Coach" class="brand-word" width="520" height="189"><img src="img/brand/globe-color.png" alt="" class="brand-icon" width="193" height="240"></a>
+  <ul class="nav-links" id="menu">
     <li><a href="index.html">Home</a></li>
     <li><a href="sobre-mi.html">Sobre mí</a></li>
     <li><a href="coaching.html">Coaching</a></li>
@@ -28,281 +30,222 @@
     <li><a href="libros.html">Libros</a></li>
     <li><a href="blog.html">Blog</a></li>
     <li><a href="contacto.html">Contacto</a></li>
+    <li class="nav-cta"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reservar sesión</a></li>
   </ul>
-  <div class="header-social">
-    <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-    <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-    <a href="https://www.facebook.com/casti.yuste/" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
-    <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
-    <a href="mailto:castiyustecoach@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  </div>
-  <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary header-cta">Reservar sesión</a>
+  <button class="nav-hamburger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
 
-<!-- HERO — TVE feature -->
-<section class="hero-dark">
-  <div class="shell">
-    <span class="eyebrow on-dark">Casti Yuste en el Canal 24 Horas · TVE</span>
+<!-- PORTADA -->
+<section class="split-hero hero-home">
+  <div class="split-hero-text">
     <h1 class="display">Lo que nadie te cuenta de la expatriación</h1>
-    <p class="hero-lede">
-      Mi intervención en televisión española sobre La Maleta Invisible que carga
-      toda familia expatriada: lo que se deja atrás, lo que se sostiene en silencio
-      y lo que sí se puede elegir.
-    </p>
-
-    <!-- Click-to-play. RTVE Noticias "Mujeres Expatriadas" segment; starts
-         playback at 0:57, where Casti's part begins. -->
-    <div class="video-glow">
-      <img class="video-glow-bg" src="img/press/tve-livestream-poster.jpg" alt="" aria-hidden="true">
-      <div class="video-frame" id="tve-video" data-video="https://www.youtube.com/embed/i7ryc6KC_Kk?start=57">
-        <img src="img/press/tve-livestream-poster.jpg" alt="Casti Yuste en RTVE Noticias">
-        <button class="video-play" aria-label="Reproducir el vídeo"><i class="fas fa-play"></i></button>
-        <div class="video-caption">24 Horas · TVE</div>
-      </div>
+    <p class="lede">Soy Casti Yuste, coach experta internacional en valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas.</p>
+    <div class="btn-row">
+      <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reserva tu primera sesión gratis</a>
+      <a href="coaching.html" class="link">¿Nueva por aquí? Conoce mi método</a>
     </div>
-
-    <!-- Rotating appearances -->
-    <div class="quote-rotator" id="press-rotator">
-      <div class="quote-slide active">
-        <p>«Cambiar de país sin perderte: la otra cara de empezar de nuevo»</p>
-        <div class="quote-source">Podcast La Cabaña · con Mara Esteban</div>
-      </div>
-      <div class="quote-slide">
-        <p>«Si el estrés te está ganando, haz esto»</p>
-        <div class="quote-source">Carrera Comercial · con Alfonso Mauricio</div>
-      </div>
-      <div class="quote-slide">
-        <p>«Cómo reinventarte después de migrar, sin empezar desde cero»</p>
-        <div class="quote-source">Concretemos · con Lina Coronado</div>
-      </div>
-      <div class="quote-slide">
-        <p>«El hogar entre maletas: cuando la expatriación transforma tu identidad»</p>
-        <div class="quote-source">Útero Vivo</div>
-      </div>
-    </div>
-    <div class="quote-dots" id="press-dots"></div>
+  </div>
+  <div class="split-hero-photo">
+    <img src="img/brand/casti-retrato.webp" alt="Casti Yuste sonríe a la cámara, sentada en una terraza luminosa" width="1000" height="1500" fetchpriority="high">
   </div>
 </section>
 
-<!-- VISTO EN — press logos, auto-scrolling -->
+<!-- VISTO EN -->
 <section class="press-strip">
   <div class="shell">
-    <span class="eyebrow">Visto en</span>
-  </div>
-  <div class="press-marquee">
-    <!-- Track is the logo set written out twice back-to-back so the
-         -50% loop point is seamless. Edit LOGO SET ONCE below; both
-         copies must stay identical or the loop will visibly jump. -->
-    <div class="press-track">
-
-      <!-- ===== LOGO SET (copy 1) ===== -->
-      <div class="press-logo">
-        <img src="img/press/logo-24h.svg" alt="Canal 24 Horas · TVE" style="height:86px;max-height:none;width:auto;margin-right:75px;">
-      </div>
-      <div class="press-logo">
-        <img src="img/press/logo-tve.svg" alt="TVE">
-      </div>
-      <div class="press-logo">
-        <img src="img/press/logo-larazon-new.webp" alt="La Razón" style="height:38px;max-height:none;max-width:none;width:auto;">
-      </div>
-      <div class="press-logo">
-        <img src="img/press/logo-sws-wordmark.png" alt="Spanish Women Society">
-      </div>
-      <div class="press-logo">
-        <img src="img/press/logo-womenalia.webp" alt="Womenalia — Embajadora NYC" style="height:52px;max-height:none;max-width:none;width:auto;">
-      </div>
-
-      <!-- ===== LOGO SET (copy 2 — identical, do not edit alone) ===== -->
-      <div class="press-logo" aria-hidden="true">
-        <img src="img/press/logo-24h.svg" alt="Canal 24 Horas · TVE" style="height:86px;max-height:none;width:auto;margin-right:75px;">
-      </div>
-      <div class="press-logo" aria-hidden="true">
-        <img src="img/press/logo-tve.svg" alt="TVE">
-      </div>
-      <div class="press-logo" aria-hidden="true">
-        <img src="img/press/logo-larazon-new.webp" alt="La Razón" style="height:38px;max-height:none;max-width:none;width:auto;">
-      </div>
-      <div class="press-logo" aria-hidden="true">
-        <img src="img/press/logo-sws-wordmark.png" alt="Spanish Women Society">
-      </div>
-      <div class="press-logo" aria-hidden="true">
-        <img src="img/press/logo-womenalia.webp" alt="Womenalia — Embajadora NYC" style="height:52px;max-height:none;max-width:none;width:auto;">
-      </div>
-
-    </div>
+    <p>Visto en</p>
+    <ul>
+      <li><img src="img/press/logo-24h.svg" alt="Canal 24 Horas · TVE" style="--h:74px;"></li>
+      <li><img src="img/press/logo-tve.svg" alt="TVE" style="--h:46px;"></li>
+      <li><img src="img/press/logo-larazon-new.webp" alt="La Razón" style="--h:34px;"></li>
+      <li><img src="img/press/logo-sws-wordmark.png" alt="Spanish Women Society" style="--h:48px;"></li>
+      <li><img src="img/press/logo-womenalia.webp" alt="Womenalia — Embajadora NYC" style="--h:44px;"></li>
+    </ul>
   </div>
 </section>
 
-<!-- MÉTODO — flagship block -->
-<section class="section section-cream">
-  <div class="shell text-center">
-    <span class="eyebrow">El método</span>
-    <h2 class="display mt-1" style="color:var(--green-dark);max-width:14ch;margin-inline:auto;">Despegar Consciente</h2>
-    <p style="color:var(--text-mid);max-width:62ch;margin:1.2rem auto 2.4rem;">
-      Adaptarse no consiste únicamente en encajar en un país nuevo, sino en aprender a
-      construirte de nuevo sin perderte a ti misma. «Despegar Consciente» es el método con
-      el que acompaño a personas y familias expatriadas a encontrar su equilibrio emocional
-      allá donde estén.
-    </p>
-    <div class="grid-3">
-      <div class="service-card">
-        <div class="icon"><i class="fas fa-compass"></i></div>
+<!-- MÉTODO -->
+<section class="section section-mist">
+  <div class="shell metodo">
+    <div>
+      <h2 class="display">Despegar Consciente</h2>
+      <p class="lede">
+        Adaptarse no consiste únicamente en encajar en un país nuevo, sino en aprender a
+        construirte de nuevo sin perderte a ti misma. «Despegar Consciente» es el método con
+        el que acompaño a personas y familias expatriadas a encontrar su equilibrio emocional
+        allá donde estén.
+      </p>
+      <div class="btn-row"><a href="coaching.html" class="btn btn-dark">Descubrir el método completo</a></div>
+    </div>
+    <ul class="pilares">
+      <li>
         <h3>Autoconocimiento</h3>
         <p>Identificar tus valores y usarlos como brújula para tomar decisiones alineadas con quien eres.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><i class="fas fa-seedling"></i></div>
+      </li>
+      <li>
         <h3>Gestión emocional</h3>
         <p>Atravesar el duelo migratorio, las pérdidas invisibles y la montaña rusa de la adaptación.</p>
-      </div>
-      <div class="service-card">
-        <div class="icon"><i class="fas fa-route"></i></div>
+      </li>
+      <li>
         <h3>Acción y propósito</h3>
         <p>Diseñar tu nueva vida de forma consciente, con claridad y dirección, en cada destino.</p>
-      </div>
-    </div>
-    <div class="mt-2">
-      <a href="coaching.html" class="btn btn-green">Descubrir el método completo</a>
-    </div>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- ÚLTIMOS POSTS — rail -->
-<section class="section section-peach">
+<!-- TVE Y ENTREVISTAS -->
+<section class="feature-dark">
   <div class="shell">
-    <div class="rail-head">
-      <div>
-        <span class="eyebrow">Desde el blog</span>
-        <h2 class="section-title mt-1" style="margin-bottom:0;">Lo más reciente</h2>
+    <div class="tve">
+      <!-- Click-to-play. RTVE Noticias "Mujeres Expatriadas" segment; starts
+           playback at 0:57, where Casti's part begins. -->
+      <div class="video-frame" id="tve-video" data-video="https://www.youtube.com/embed/i7ryc6KC_Kk?start=57">
+        <img src="img/press/tve-livestream-poster.jpg" alt="Casti Yuste en RTVE Noticias" loading="lazy">
+        <button type="button" class="video-play"><i class="fas fa-play" aria-hidden="true"></i><span>Ver el vídeo</span></button>
       </div>
-      <a href="blog.html" class="btn btn-green">Ver todo</a>
+      <div>
+        <h2>Casti Yuste en el Canal 24 Horas de TVE</h2>
+        <p>
+          Mi intervención en televisión española sobre La Maleta Invisible que carga
+          toda familia expatriada: lo que se deja atrás, lo que se sostiene en silencio
+          y lo que sí se puede elegir.
+        </p>
+      </div>
     </div>
-    <div class="rail" id="home-rail">
-      <!-- populated by blog.js -->
+
+    <ul class="apariciones">
+      <li><a href="posts/cambiar-de-pais-sin-perderte-la-otra-cara-de-empezar-de-nuevo.html">
+        <span class="titulo">Cambiar de país sin perderte: la otra cara de empezar de nuevo</span>
+        <span class="medio">Podcast La Cabaña, con Mara Esteban</span>
+      </a></li>
+      <li><a href="posts/liderazgo-con-proposito-gestion-del-estres-y-resiliencia-emocional.html">
+        <span class="titulo">Si el estrés te está ganando, haz esto</span>
+        <span class="medio">Carrera Comercial, con Alfonso Mauricio</span>
+      </a></li>
+      <li><a href="posts/como-reinventarte-despues-de-migrar-sin-empezar-desde-cero.html">
+        <span class="titulo">Cómo reinventarte después de migrar, sin empezar desde cero</span>
+        <span class="medio">Concretemos, con Lina Coronado</span>
+      </a></li>
+      <li><a href="posts/el-hogar-entre-maletas.html">
+        <span class="titulo">El hogar entre maletas: cuando la expatriación transforma tu identidad</span>
+        <span class="medio">Útero Vivo</span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section class="section">
+  <div class="shell">
+    <div class="story-split wide-photo">
+      <div class="story-media">
+        <img src="img/2025/10/20250920_NEVEN_185-1024x683.jpeg" alt="Casti Yuste en el escenario presentando su libro ante el público" width="1024" height="683" loading="lazy">
+      </div>
+      <div class="story-body">
+        <h2 class="section-title">Soy María del Castañar, Casti</h2>
+        <p>Soy mamá expatriada de familia numerosa. Desde 2009 he residido en diferentes países de Europa y América, junto a mi esposo e hijos.</p>
+        <p>Soy una persona como tú. Yo también me topé de bruces con la cara menos amable de la expatriación. Investigué y me formé en desarrollo personal hasta dar con la clave, esa pieza del puzzle que me faltaba, y conseguí disfrutar de mi vida de expatriada y, al mismo tiempo, encontrar mi verdadera vocación: poner mi experiencia al servicio de tantas otras personas que, como tú, están en la búsqueda de esa pieza clave que les haga disfrutar de su nueva vida.</p>
+        <div class="about-signature">Casti Yuste</div>
+        <a href="sobre-mi.html" class="btn btn-line">Más sobre mí</a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- TEMAS -->
-<section class="section section-cream" style="padding-top:48px;padding-bottom:48px;">
+<section class="section section-peach">
   <div class="shell">
     <div class="pillars">
       <div>
-        <span class="eyebrow">Explora por tema</span>
-        <h2 class="section-title pillars-title">¿Qué estás atravesando?</h2>
+        <h2 class="section-title">¿Qué estás atravesando?</h2>
         <ul class="pillars-list">
           <li><a href="blog.html?cat=Emociones">Emociones</a></li>
           <li><a href="blog.html?cat=Valores">Valores</a></li>
           <li><a href="blog.html?cat=Herramientas">Herramientas</a></li>
           <li><a href="blog.html?cat=Family">Familia</a></li>
           <li><a href="blog.html?cat=Personal">Personal</a></li>
-          <li><a href="blog.html">Duelo migratorio</a></li>
+          <li><a href="posts/duelo-migratorio.html">Duelo migratorio</a></li>
           <li><a href="blog.html">Identidad</a></li>
           <li><a href="blog.html">Adaptación</a></li>
         </ul>
       </div>
       <div class="pillars-media">
-        <img src="img/2023/08/IMG_9213.jpg" alt="Casti Yuste con su familia">
+        <img src="img/2023/08/IMG_9213.jpg" alt="Los hijos de Casti Yuste, abrazados frente a un embalse" width="640" height="520" loading="lazy">
       </div>
     </div>
   </div>
 </section>
 
-<!-- LIBRO / EBOOK — dark feature -->
-<section class="feature-dark">
+<!-- ÚLTIMOS POSTS -->
+<section class="section">
   <div class="shell">
-    <div class="feature-split">
-      <img src="img/2023/05/EBOOK-1-SUELTO-1-1024x1024.png" alt="Ebook: 7 claves para adaptarte a tu nuevo destino">
-      <div>
-        <span class="eyebrow on-dark">Recurso gratuito</span>
-        <h2 class="display mt-1">7 claves para adaptarte a tu nuevo destino</h2>
-        <p style="margin:1.2rem 0 2rem;max-width:52ch;">
-          Descarga gratis la guía con la que empezar hoy tu proceso de adaptación consciente.
-          Y si quieres profundizar, encontrarás en <em>La maleta de la pareja expatriada</em>
-          todo lo que aprendí en dieciséis años acompañando a mi familia por el mundo.
-        </p>
-        <a href="contacto.html" class="btn btn-salmon">Descargar gratis</a>
-        <a href="libros.html" class="btn btn-outline" style="margin-left:0.6rem;">Ver mis libros</a>
+    <div class="rail-head">
+      <h2 class="section-title">Lo más reciente en el blog</h2>
+      <a href="blog.html" class="link">Ver todos los artículos</a>
+    </div>
+    <div class="latest" id="home-rail">
+      <!-- populated by blog.js -->
+    </div>
+  </div>
+</section>
+
+<!-- EBOOK -->
+<section class="ebook">
+  <div class="shell">
+    <div class="ebook-libro"><div class="tapa"><img src="img/brand/libros/claves.webp" alt="Ebook: 7 claves para adaptarte a tu nuevo destino" width="760" height="1140" loading="lazy"></div></div>
+    <div class="ebook-text">
+      <h2>7 claves para adaptarte a tu nuevo destino</h2>
+      <p>
+        Descarga gratis la guía con la que empezar hoy tu proceso de adaptación consciente.
+        Y si quieres profundizar, encontrarás en <em>La maleta de la pareja expatriada</em>
+        todo lo que aprendí en dieciséis años acompañando a mi familia por el mundo.
+      </p>
+      <div class="btn-row">
+        <a href="contacto.html" class="btn btn-primary">Descarga gratis</a>
+        <a href="libros.html" class="link">Ver mis libros</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- NEWSLETTER -->
-<section class="section section-peach newsletter-section" style="position:relative;">
-  <div class="dot-pattern" style="top:20px;right:40px;"></div>
-  <div class="shell">
-    <div class="newsletter-inner">
-      <h2>No te pierdas mis próximos talleres y novedades.</h2>
-      <p>Suscríbete a mi newsletter para estar unid@s en el viaje.</p>
-      <form class="newsletter-form">
-        <input type="email" placeholder="Tu correo electrónico" required>
-        <button type="submit" class="btn btn-green">Suscribirme</button>
-      </form>
-    </div>
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <h2>No te pierdas mis próximos talleres y novedades.</h2>
+    <p>Suscríbete a mi newsletter para estar unid@s en el viaje.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" autocomplete="email" required>
+      <button type="submit" class="btn btn-dark">Suscribirme</button>
+    </form>
   </div>
 </section>
 
-<!-- SOBRE MÍ -->
-<section class="section section-cream">
-  <div class="shell">
-    <div class="grid-2">
-      <div class="about-photo">
-        <img src="img/2023/03/IMG_7106-683x1024.jpeg" alt="Casti Yuste"
-             style="width:100%;max-width:380px;border-radius:6px;box-shadow:8px 8px 30px rgba(0,0,0,0.12);">
-      </div>
-      <div>
-        <span class="eyebrow">¡Hola!</span>
-        <h2 class="section-title mt-1">Soy María del Castañar, Casti,<br>coach experta internacional en valores y expatriaciones.</h2>
-        <p style="color:var(--text-mid);margin-bottom:1rem;">Soy mamá expatriada de familia numerosa. Desde 2009 he residido en diferentes países de Europa y América, junto a mi esposo e hijos.</p>
-        <p style="color:var(--text-mid);margin-bottom:1rem;">Soy una persona como tú. Yo también me topé de bruces con la cara menos amable de la expatriación. Investigué y me formé en desarrollo personal hasta dar con la clave, esa pieza del puzzle que me faltaba, y conseguí disfrutar de mi vida de expatriada y, al mismo tiempo, encontrar mi verdadera vocación: poner mi experiencia al servicio de tantas otras personas que, como tú, están en la búsqueda de esa pieza clave que les haga disfrutar de su nueva vida.</p>
-        <div class="about-signature">Casti Yuste</div>
-        <a href="sobre-mi.html" class="btn btn-salmon">Más sobre mí</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="footer-logo">Casti Yuste</div>
-      <p>Coach Experta Internacional en Valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas con mi método "Despegar Consciente".</p>
-      <div class="footer-social">
-        <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-        <a href="https://www.facebook.com" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
-        <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
-    <a href="mailto:castiyustecoach@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-      </div>
+      <p>Coach Experta Internacional en Valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas con mi método «Despegar Consciente».</p>
     </div>
     <div class="footer-nav">
       <h4>Páginas</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="sobre-mi.html">Sobre mí</a></li>
-        <li><a href="coaching-personal.html">Coaching Personal</a></li>
-        <li><a href="coaching-grupal.html">Coaching Grupal</a></li>
-        <li><a href="talleres.html">Talleres</a></li>
-        <li><a href="libros.html">Libros</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="libros.html">Libros</a></li><li><a href="blog.html">Blog</a></li><li><a href="contacto.html">Contacto</a></li></ul>
     </div>
     <div class="footer-contact">
       <h4>Contacto</h4>
-      <p><i class="fas fa-envelope" style="margin-right:6px;opacity:0.7;"></i> info@castiyuste.com</p>
-      <p style="margin-top:1rem;opacity:0.75;font-size:0.85rem;">Coaching online para familias expatriadas en todo el mundo.</p>
+      <a href="mailto:info@castiyuste.com">info@castiyuste.com</a>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/casti.yuste/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
     </div>
   </div>
-  <div class="footer-bottom">
-    <p>© 2026 Casti Yuste Coach.</p>
-    <a href="politica-privacidad.html">Política de privacidad</a>
-  </div>
+  <div class="footer-bottom"><p>© 2026 Casti Yuste Coach.</p><a href="politica-privacidad.html">Política de privacidad</a></div>
 </footer>
 
-<a href="coaching.html" class="badge-fab">¿Nueva<br>por aquí?</a>
 
 <script>
   /* ────────────────────────────────────────────────────────────

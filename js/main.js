@@ -13,9 +13,12 @@ document.addEventListener('DOMContentLoaded', function () {
   const hamburger = document.querySelector('.nav-hamburger');
   const navLinks = document.querySelector('.nav-links');
   if (hamburger && navLinks) {
-    hamburger.addEventListener('click', function () {
-      navLinks.classList.toggle('open');
-    });
+    const setMenu = open => {
+      navLinks.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', String(open));
+    };
+    hamburger.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
   }
 
   // FAQ accordion
@@ -76,38 +79,6 @@ document.addEventListener('DOMContentLoaded', function () {
     link.classList.toggle('active', file === target);
   });
 
-  // Press quote rotator (hero)
-  const slides = document.querySelectorAll('#press-rotator .quote-slide');
-  const dotWrap = document.getElementById('press-dots');
-  if (slides.length && dotWrap) {
-    let active = 0;
-    let timer = null;
-
-    slides.forEach((_, i) => {
-      const dot = document.createElement('button');
-      dot.className = 'quote-dot' + (i === 0 ? ' active' : '');
-      dot.type = 'button';
-      dot.setAttribute('aria-label', 'Ver aparición ' + (i + 1));
-      dot.addEventListener('click', () => { show(i); restart(); });
-      dotWrap.appendChild(dot);
-    });
-
-    const dots = dotWrap.querySelectorAll('.quote-dot');
-
-    function show(i) {
-      active = i;
-      slides.forEach((s, n) => s.classList.toggle('active', n === i));
-      dots.forEach((d, n) => d.classList.toggle('active', n === i));
-    }
-
-    function restart() {
-      clearInterval(timer);
-      timer = setInterval(() => show((active + 1) % slides.length), 6000);
-    }
-
-    restart();
-  }
-
   // Featured video — click to play, swaps the poster for the real player
   const frame = document.getElementById('tve-video');
   if (frame) {
@@ -149,6 +120,15 @@ document.addEventListener('DOMContentLoaded', function () {
   if (badge) {
     const dest = (badge.getAttribute('href') || '').split('/').pop();
     if (dest && dest === currentFile) badge.remove();
+
+    // Se aparta al bajar, para no tapar el texto, y vuelve al subir.
+    let lastY = window.scrollY;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (Math.abs(y - lastY) < 8) return;
+      badge.classList.toggle('is-away', y > lastY && y > 120);
+      lastY = y;
+    }, { passive: true });
   }
 
   // Reseñas — «Leer más» sólo cuando el texto se está recortando de verdad,
@@ -181,7 +161,6 @@ document.addEventListener('DOMContentLoaded', function () {
       form.appendChild(el);
     }
     el.hidden = !text;
-    el.style.cssText = 'color:#a34a37;font-size:0.92rem;line-height:1.5;flex-basis:100%;';
     el.textContent = text;
   }
 
@@ -227,7 +206,7 @@ document.addEventListener('DOMContentLoaded', function () {
       e.preventDefault();
       const email = nlForm.querySelector('input[type="email"]').value.trim();
       sendForm(nlForm, 'Nueva suscripción a la newsletter', { email: email }, () => {
-        nlForm.innerHTML = '<p style="color:var(--green-dark);font-weight:600;padding:12px 0;">✓ ¡Gracias! He recibido tu suscripción.</p>';
+        nlForm.innerHTML = '<p class="form-ok">¡Gracias! He recibido tu suscripción.</p>';
       });
     });
   }
@@ -238,10 +217,12 @@ document.addEventListener('DOMContentLoaded', function () {
       e.preventDefault();
       const f = new FormData(cForm);
       if (f.get('botcheck')) return; // casilla oculta: sólo la marcan los robots
-      const asunto = f.get('asunto').trim();
-      sendForm(cForm, 'Web: ' + (asunto || 'nuevo mensaje de ' + f.get('name')), {
+      // «Asunto» y «Empresa» no están en todos los formularios.
+      const asunto = (f.get('asunto') || '').trim();
+      const empresa = (f.get('empresa') || '').trim();
+      sendForm(cForm, 'Web: ' + (asunto || 'nuevo mensaje de ' + f.get('name')), Object.assign({
         name: f.get('name'), email: f.get('email'), message: f.get('message')
-      }, () => {
+      }, empresa && { empresa: empresa }), () => {
         cForm.style.display = 'none';
         document.querySelector('#contact-success').style.display = 'block';
       });

@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Coaching Grupal | Casti Yuste Coach</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="img/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..700;1,400..700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -15,8 +18,8 @@
 
 <!-- HEADER -->
 <header class="site-header">
-  <a href="index.html" class="brand"><img src="img/logos/casti-yuste-text-white.png" alt="Casti Yuste Coach" class="brand-word"><img src="img/logos/globe-hearts-white.png" alt="" class="brand-icon"></a>
-  <ul class="nav-links">
+  <a href="index.html" class="brand"><img src="img/brand/wordmark.png" alt="Casti Yuste Coach" class="brand-word" width="520" height="189"><img src="img/brand/globe-color.png" alt="" class="brand-icon" width="193" height="240"></a>
+  <ul class="nav-links" id="menu">
     <li><a href="index.html">Home</a></li>
     <li><a href="sobre-mi.html">Sobre mí</a></li>
     <li><a href="coaching.html">Coaching</a></li>
@@ -24,44 +27,42 @@
     <li><a href="libros.html">Libros</a></li>
     <li><a href="blog.html">Blog</a></li>
     <li><a href="contacto.html">Contacto</a></li>
+    <li class="nav-cta"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reservar sesión</a></li>
   </ul>
-  <div class="header-social">
-    <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-    <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-    <a href="https://www.facebook.com" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
-    <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank"><i class="fab fa-youtube"></i></a>
-    <a href="mailto:castiyustecoach@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-  </div>
-  <button class="nav-hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary header-cta">Reservar sesión</a>
+  <button class="nav-hamburger" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </header>
 
-<!-- HERO -->
-<section class="about-hero">
-  <div class="shell">
-    <div class="about-hero-split">
-      <div>
-        <span class="eyebrow on-dark">Sabiduría colectiva</span>
-        <h1 class="display">Coaching Grupal</h1>
-        <p class="about-hero-lede">Con el Coaching GRUPAL conseguirás un mayor impacto al descubrir las herramientas que te ayudarán a conocerte desde la sabiduría colectiva y aprendiendo de otros. Alcanzarás un cambio efectivo y afectivo hacia tus metas, aprovechando la experiencia y energía del grupo que tendrás. Te llevará a conseguir una mayor implicación para tomar acción.</p>
-        <p class="about-hero-lede">Podrás tener una visión Macro y Micro de la situación en la que te encuentras y el plan que quieres llevar a cabo para alcanzar tus objetivos. Contarás con la integración en un grupo, conociendo cambios culturales, los distintos mapas y con el apoyo en iniciativas de aprendizajes.</p>
-        <p class="about-hero-lede">En el proceso de coaching grupal está basada en la confianza, respeto y confidencialidad de cada uno de los integrantes del grupo. Cada sesión tiene una duración de 90-120 minutos aprox.</p>
-      </div>
-      <div class="about-hero-figure wide">
-        <img src="img/2023/05/pexels-diva-plavalaguna-6146704-scaled.jpg"
-             alt="Varias manos formando un círculo con los puños unidos">
-      </div>
+<!-- PORTADA -->
+<section class="split-hero">
+  <div class="split-hero-text">
+    <span class="eyebrow">Sabiduría colectiva</span>
+    <h1 class="display">Coaching Grupal</h1>
+    <p class="lede">Con el Coaching GRUPAL conseguirás un mayor impacto al descubrir las herramientas que te ayudarán a conocerte desde la sabiduría colectiva y aprendiendo de otros.</p>
+    <div class="btn-row"><a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">Reserva tu primera sesión gratis</a></div>
+  </div>
+  <div class="split-hero-photo">
+    <img src="img/2023/05/pexels-diva-plavalaguna-6146704-scaled.jpg" alt="Varias manos formando un círculo con los puños unidos" fetchpriority="high">
+  </div>
+</section>
+
+<!-- CÓMO ES EL PROCESO -->
+<section class="section">
+  <div class="shell beneficios">
+    <h2 class="section-title">Así es el proceso</h2>
+    <div class="prose">
+      <p>Alcanzarás un cambio efectivo y afectivo hacia tus metas, aprovechando la experiencia y energía del grupo que tendrás. Te llevará a conseguir una mayor implicación para tomar acción.</p>
+      <p>Podrás tener una visión Macro y Micro de la situación en la que te encuentras y el plan que quieres llevar a cabo para alcanzar tus objetivos. Contarás con la integración en un grupo, conociendo cambios culturales, los distintos mapas y con el apoyo en iniciativas de aprendizajes.</p>
+      <p>En el proceso de coaching grupal está basada en la confianza, respeto y confidencialidad de cada uno de los integrantes del grupo. Cada sesión tiene una duración de 90-120 minutos aprox.</p>
     </div>
   </div>
 </section>
 
 <!-- QUÉ VAS A CONSEGUIR -->
-<section class="section section-cream">
-  <div class="shell">
-    <div class="text-center" style="max-width:52ch;margin:0 auto 2.4rem;">
-      <h2 class="section-title">¿Qué vas a conseguir con coaching grupal?</h2>
-    </div>
-    <div style="max-width:760px;margin:0 auto;">
-      <ul class="benefits-list">
+<section class="section section-mist">
+  <div class="shell beneficios">
+    <h2 class="section-title">¿Qué vas a conseguir con coaching grupal?</h2>
+    <ul class="benefits-list">
         <li>Alcanzar metas.</li>
         <li>Ampliar consciencia.</li>
         <li>Ampliar conocimientos.</li>
@@ -69,8 +70,7 @@
         <li>Entorno de confianza compartido.</li>
         <li>Implicación ante los compromisos para alcanzar tus metas.</li>
         <li>Conocer otras perspectivas.</li>
-      </ul>
-    </div>
+    </ul>
   </div>
 </section>
 
@@ -78,9 +78,9 @@
 <section class="feature-dark">
   <div class="shell">
     <div class="quote-block">
-      <blockquote>&laquo; No son más inteligentes o fuertes los que sobreviven, sino los que mejor se adaptan a los cambios &raquo;</blockquote>
+      <blockquote>«No son más inteligentes o fuertes los que sobreviven, sino los que mejor se adaptan a los cambios»</blockquote>
       <cite>Charles Darwin</cite>
-      <p style="color:var(--on-ink-dim);max-width:56ch;margin:1.4rem auto 0;">Cambia tu punto de vista y visita otras perspectivas con un entorno grupal donde compartiremos vivencias conjuntas y encontraremos herramientas para seguir hacia adelante caminando juntos.</p>
+      <p>Cambia tu punto de vista y visita otras perspectivas con un entorno grupal donde compartiremos vivencias conjuntas y encontraremos herramientas para seguir hacia adelante caminando juntos.</p>
     </div>
   </div>
 </section>
@@ -88,17 +88,17 @@
 <!-- SERVICIOS -->
 <section class="section section-peach">
   <div class="shell">
-    <div class="text-center" style="max-width:60ch;margin:0 auto 2.6rem;">
-      <h2 class="section-title" style="margin-bottom:0.5rem;">Cuenta contigo, cuenta conmigo.</h2>
-      <p style="color:var(--text-mid);font-size:1.1rem;">Reserva tu primera sesión GRATIS.</p>
+    <div class="section-head">
+      <h2 class="section-title">Cuenta contigo, cuenta conmigo.</h2>
+      <p>Reserva tu primera sesión GRATIS.</p>
     </div>
-    <div class="offer-grid cols-2" style="max-width:820px;margin:0 auto;">
+    <div class="offer-grid cols-2">
       <div class="offer-card">
         <h3>Proceso de Coaching Grupal</h3>
         <p>Espacio seguro y de confianza, enfocado en acompañar a personas con un objetivo en común, mediante 6 sesiones, donde identificarán tus valores, fortalezas y debilidades para gestionarlas y elaborar un plan de acción saludable para alcanzar tu meta. Trabajar en grupo te aporta la riqueza de ver las diferentes perspectivas que existen de una misma situación.</p>
         <div class="offer-foot">
           <span class="offer-kicker">Grupo máx. 8 personas</span>
-          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-salmon">¡RESERVAR!</a>
+          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">¡Reservar!</a>
         </div>
       </div>
       <div class="offer-card">
@@ -106,7 +106,7 @@
         <p>Sesión única enfocada en tratar un tema de interés común a todas las personas del grupo.</p>
         <div class="offer-foot">
           <span class="offer-kicker">Grupo máx. 8 personas</span>
-          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-salmon">¡RESERVAR!</a>
+          <a href="https://calendly.com/castiyuste/30min" target="_blank" rel="noopener" class="btn btn-primary">¡Reservar!</a>
         </div>
       </div>
     </div>
@@ -114,90 +114,86 @@
 </section>
 
 <!-- OTRAS VÍAS -->
-<section class="section section-cream">
+<section class="section">
   <div class="shell">
-    <div class="text-center" style="max-width:56ch;margin:0 auto 2.4rem;">
-      <span class="eyebrow">¿No es lo que buscas?</span>
-      <h2 class="section-title mt-1">Otras formas de trabajar junt@s</h2>
-    </div>
-    <div class="rutas cols-2" style="max-width:760px;margin:0 auto;">
+    <h2 class="section-title">Otras formas de trabajar junt@s</h2>
+    <div class="rutas cols-2">
       <a class="ruta" href="coaching-personal.html">
         <span class="para">Para ti</span>
         <h3>Sesiones individuales</h3>
         <p class="intro">Tres tipos de sesión 1:1 para acompañarte a conseguir tus objetivos.</p>
-        <span class="ir">Ver sesiones individuales →</span>
+        <span class="ir link">Ver sesiones individuales</span>
       </a>
       <a class="ruta" href="coaching-empresas.html">
         <span class="para">Para empresas</span>
         <h3>Equipos</h3>
         <p class="intro">Acompañamiento a equipos que comparten un objetivo de negocio.</p>
-        <span class="ir">Ver propuesta para equipos →</span>
+        <span class="ir link">Ver propuesta para equipos</span>
       </a>
     </div>
   </div>
 </section>
 
 <!-- TESTIMONIOS -->
-<section class="section section-peach">
+<section class="section section-mist">
   <div class="shell">
-    <div class="text-center" style="margin:0 auto 2.4rem;">
-      <h2 class="section-title">~ Testimonios y opiniones ~</h2>
-    </div>
+    <h2 class="section-title">Testimonios y opiniones</h2>
     <div class="reviews">
       <article class="review-card">
-        <div class="review-head">
-          <div class="review-avatar" aria-hidden="true">N</div>
-          <div class="review-who">
-            <span class="review-name">Nohora Orjuela</span>
-            <div class="stars" role="img" aria-label="5 de 5 estrellas">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-          </div>
-        </div>
         <p class="review-text clamped">Que no estamos solas cuando dejamos nuestro país o retornamos después de vivir lejos por mucho tiempo.</p>
         <button type="button" class="review-more" aria-expanded="false">Leer más</button>
-      </article>
-
-      <article class="review-card">
-        <div class="review-head">
-          <div class="review-avatar alt" aria-hidden="true">I</div>
-          <div class="review-who">
-            <span class="review-name">Iris Paz</span>
-            <div class="stars" role="img" aria-label="5 de 5 estrellas">
-              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-            </div>
-          </div>
+        <div class="review-who">
+          <span class="review-name">Nohora Orjuela</span>
+          <span class="stars" role="img" aria-label="5 de 5 estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
         </div>
+      </article>
+      <article class="review-card">
         <p class="review-text clamped">El saber que somos varias personas descubriendo nuevas costumbres, nuevos mundos, diferentes sociedades y todo lo que ello nos puede agregar, como grandes oportunidades, red de contactos y sobre todo, un vínculo de amistad verdadero y sostenible.</p>
         <button type="button" class="review-more" aria-expanded="false">Leer más</button>
+        <div class="review-who">
+          <span class="review-name">Iris Paz</span>
+          <span class="stars" role="img" aria-label="5 de 5 estrellas"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+        </div>
       </article>
     </div>
   </div>
 </section>
 
 <!-- NEWSLETTER -->
-<section class="section section-cream newsletter-section" style="position:relative;">
-  <div class="dot-pattern" style="top:20px;right:40px;"></div>
-  <div class="shell">
-    <div class="newsletter-inner">
-      <h2>No te pierdas mis próximos talleres y novedades.</h2>
-      <p>Suscríbete a mi newsletter para estar unidos en el viaje.</p>
-      <form class="newsletter-form">
-        <input type="email" placeholder="Tu correo electrónico" required>
-        <button type="submit" class="btn btn-green">Suscribirme</button>
-      </form>
-    </div>
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <h2>No te pierdas mis próximos talleres y novedades.</h2>
+    <p>Suscríbete a mi newsletter para estar unidos en el viaje.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" autocomplete="email" required>
+      <button type="submit" class="btn btn-dark">Suscribirme</button>
+    </form>
   </div>
 </section>
 
 <footer>
   <div class="footer-inner">
-    <div class="footer-brand"><div class="footer-logo">Casti Yuste</div><p>Coach Experta Internacional en Valores y expatriaciones.</p><div class="footer-social"><a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a><a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a><a href="mailto:castiyustecoach@gmail.com"><i class="fas fa-envelope"></i></a></div></div>
-    <div class="footer-nav"><h4>Páginas</h4><ul><li><a href="index.html">Home</a></li><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="libros.html">Libros</a></li><li><a href="blog.html">Blog</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
-    <div class="footer-contact"><h4>Contacto</h4><p><i class="fas fa-envelope" style="margin-right:6px;"></i> info@castiyuste.com</p></div>
+    <div class="footer-brand">
+      <div class="footer-logo">Casti Yuste</div>
+      <p>Coach Experta Internacional en Valores y expatriaciones. Te acompaño a disfrutar de una vida plena allá donde residas con mi método «Despegar Consciente».</p>
+    </div>
+    <div class="footer-nav">
+      <h4>Páginas</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="talleres.html">Talleres</a></li><li><a href="libros.html">Libros</a></li><li><a href="blog.html">Blog</a></li><li><a href="contacto.html">Contacto</a></li></ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contacto</h4>
+      <a href="mailto:info@castiyuste.com">info@castiyuste.com</a>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/castiyuste/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/castiyuste" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/casti.yuste/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.youtube.com/@CastiYuste" aria-label="YouTube" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
   </div>
   <div class="footer-bottom"><p>© 2026 Casti Yuste Coach.</p><a href="politica-privacidad.html">Política de privacidad</a></div>
 </footer>
 <script src="js/main.js"></script>
-<a href="coaching.html" class="badge-fab">¿Nueva<br>por aquí?</a>
+<a href="coaching.html" class="badge-fab">¿Nueva por aquí?</a>
 </body></html>

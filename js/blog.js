@@ -13,55 +13,37 @@ const ASSET_PREFIX = IN_POSTS_DIR ? '../' : '';
 
 let allPosts = [];
 
-// Fallback tint when a post has no image yet
-const CARD_COLORS = [
-  'linear-gradient(135deg, #c8dbbe, #8aaa76)',
-  'linear-gradient(135deg, #e8c4b4, #c97e6a)',
-  'linear-gradient(135deg, #d4e4c8, #a0c488)',
-  'linear-gradient(135deg, #f0d8cc, #e8a898)',
-  'linear-gradient(135deg, #b8d4a8, #7aad6e)',
-];
-
 function escapeHtml(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   }[c]));
 }
 
-function thumbMarkup(post, index) {
-  if (post.image) {
-    return `<img src="${ASSET_PREFIX}${escapeHtml(post.image)}" alt="" loading="lazy">`;
-  }
-  const color = CARD_COLORS[index % CARD_COLORS.length];
-  return `<div style="height:100%;background:${color};display:flex;
-    align-items:center;justify-content:center;font-size:2.5rem;opacity:0.5;">✈️</div>`;
-}
+// «Family» es el nombre interno de la categoría; en pantalla va en español.
+const CATEGORY_LABELS = { Family: 'Familia' };
 
-// Card used in the homepage rail
-function createRailCard(post, index) {
+function categoryLabel(post) {
   const cat = (post.categories || [])[0] || 'Blog';
-  return `
-    <a href="${POST_PATH}${encodeURIComponent(post.slug)}.html" class="rail-card">
-      <div class="thumb">${thumbMarkup(post, index)}</div>
-      <div class="body">
-        <div class="kicker">${escapeHtml(cat)}</div>
-        <h3>${escapeHtml(post.title)}</h3>
-        <div class="meta">${escapeHtml(post.date)}</div>
-      </div>
-    </a>`;
+  return CATEGORY_LABELS[cat] || cat;
 }
 
-// Card used in the blog.html grid
-function createBlogCard(post, index) {
+function displayDate(post) {
+  if (!post.date_iso) return post.date || '';
+  return new Date(post.date_iso + 'T12:00:00')
+    .toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+
+// La misma tarjeta para la portada y el blog; `variant` cambia la composición:
+// 'lead' (grande), 'row' (foto pequeña a la izquierda) o '' (rejilla del blog).
+function createCard(post, variant) {
+  const img = post.image
+    ? `<img src="${ASSET_PREFIX}${escapeHtml(post.image)}" alt="" loading="lazy">` : '';
   return `
-    <a href="${POST_PATH}${encodeURIComponent(post.slug)}.html" class="blog-card" style="text-decoration:none;">
-      <div class="blog-card-img">
-        ${thumbMarkup(post, index)}
-        <span class="blog-card-read-time">5 MIN READ</span>
-      </div>
-      <div class="blog-card-body">
-        <div class="blog-card-title">${escapeHtml(post.title)}</div>
-        <div class="blog-card-date">${escapeHtml(post.date)}</div>
+    <a href="${POST_PATH}${encodeURIComponent(post.slug)}.html" class="post-card ${variant}">
+      <div class="thumb">${img}</div>
+      <div>
+        <div class="meta"><b>${escapeHtml(categoryLabel(post))}</b> · ${escapeHtml(displayDate(post))}</div>
+        <h3>${escapeHtml(post.title)}</h3>
       </div>
     </a>`;
 }
@@ -80,7 +62,10 @@ async function loadPosts() {
 function renderHomeRail() {
   const rail = document.getElementById('home-rail');
   if (!rail) return;
-  rail.innerHTML = allPosts.slice(0, 6).map((p, i) => createRailCard(p, i)).join('');
+  const [lead, ...rest] = allPosts.slice(0, 5);
+  if (!lead) return;
+  rail.innerHTML = createCard(lead, 'lead')
+    + `<div class="latest-list">${rest.map(p => createCard(p, 'row')).join('')}</div>`;
 }
 
 function renderBlogPage(filter) {
@@ -92,12 +77,16 @@ function renderBlogPage(filter) {
     : allPosts;
 
   grid.innerHTML = posts.length
-    ? posts.map((p, i) => createBlogCard(p, i)).join('')
-    : '<p style="color:var(--text-light);grid-column:1/-1;text-align:center;padding:2rem;">No hay artículos en esta categoría.</p>';
+    ? posts.map(p => createCard(p, '')).join('')
+    : '<p class="blog-empty">No hay artículos en esta categoría.</p>';
 
-  // Reflect the active filter in the button row
+  // Marca el filtro activo y esconde los que aún no tienen artículos
   document.querySelectorAll('.filter-btn').forEach(b => {
-    b.classList.toggle('active', (b.dataset.filter || '') === (filter || 'Todos'));
+    const cat = b.dataset.filter || 'Todos';
+    b.hidden = cat !== 'Todos' && !allPosts.some(p => (p.categories || []).includes(cat));
+    const on = (b.dataset.filter || '') === (filter || 'Todos');
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
   });
 }
 
