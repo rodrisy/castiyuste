@@ -1074,8 +1074,6 @@ footer h4 {
 .book-text { color: var(--text-mid); max-width: 23em; margin-bottom: 1.3rem; }
 .book .btn { align-self: end; margin-bottom: var(--entre); }
 
-.btn-off { border: 2px dashed var(--text-light); color: var(--text-light); cursor: default; }
-
 .story-media .tapa { width: min(100%, 420px); margin-inline: auto; }
 
 /* Contacto */
