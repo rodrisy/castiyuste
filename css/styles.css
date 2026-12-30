@@ -1004,6 +1004,10 @@ footer h4 {
 .taller-head .section-title { margin-bottom: 0.8rem; }
 .taller-head img { width: 100%; border-radius: var(--radius); margin-top: 1.6rem; }
 
+/* Fotos de los talleres: enteras y a la misma altura (--r = ancho / alto). */
+.taller-fotos { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.taller-fotos img { flex: var(--r) 1 0; min-width: 0; height: auto; aspect-ratio: var(--r); object-fit: cover; border-radius: var(--radius); }
+
 .taller-tagline {
   font-family: var(--font-heading);
   font-style: italic;
@@ -1355,6 +1359,8 @@ footer h4 {
 
   .newsletter-form .btn { flex: 1 1 100%; }
   .taller-index .nombre { flex-basis: 100%; }
+  .taller-fotos { gap: 0.7rem; }
+  .taller-fotos .entera { flex-basis: 100%; }
   .footer-inner { grid-template-columns: 1fr; }
   .post-body { font-size: 1.25rem; }
   .post-body blockquote, .post-body blockquote p { font-size: 1.45rem; }
